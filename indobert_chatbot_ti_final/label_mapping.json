@@ -1,0 +1,34 @@
+{
+  "0": {
+    "name": "Algoritma",
+    "answer": "Algoritma adalah urutan langkah-langkah logis dan sistematis untuk menyelesaikan masalah. Contoh: sorting, searching, rekursif, greedy, divide and conquer."
+  },
+  "1": {
+    "name": "Struktur Data",
+    "answer": "Struktur data adalah cara menyimpan dan mengatur data agar efisien. Jenis: array, linked list, stack, queue, tree, graph. Masing-masing memiliki karakteristik dan penggunaan berbeda."
+  },
+  "2": {
+    "name": "Basis Data",
+    "answer": "Basis data adalah kumpulan data terstruktur yang dikelola DBMS. Contoh: MySQL, PostgreSQL. Konsep: tabel, SQL, normalisasi, ACID, indexing, transaksi."
+  },
+  "3": {
+    "name": "Jaringan Komputer",
+    "answer": "Jaringan komputer menghubungkan perangkat untuk berbagi sumber daya. Jenis: LAN, WAN, MAN. Protokol: TCP/IP, HTTP, DNS, DHCP. Topologi: star, bus, ring. Keamanan: firewall, enkripsi, VPN."
+  },
+  "4": {
+    "name": "Kecerdasan Buatan",
+    "answer": "Kecerdasan buatan (AI) adalah simulasi intelegensi manusia oleh mesin. Cabang: machine learning, deep learning, NLP, computer vision, robotics. Contoh: ChatGPT, face recognition, rekomendasi produk."
+  },
+  "5": {
+    "name": "Keamanan Siber",
+    "answer": "Keamanan siber melindungi sistem dari serangan digital. Ancaman: malware, phishing, ransomware, DDoS. Perlindungan: enkripsi, firewall, antivirus, VPN, two-factor authentication, backup."
+  },
+  "6": {
+    "name": "Rekayasa Perangkat Lunak",
+    "answer": "Rekayasa perangkat lunak (RPL) adalah pendekatan sistematis pengembangan perangkat lunak. Metode: waterfall, agile, scrum, DevOps. Tahapan SDLC: requirements, design, implementation, testing, deployment, maintenance."
+  },
+  "7": {
+    "name": "Sistem Operasi",
+    "answer": "Sistem operasi mengelola hardware dan menyediakan layanan untuk aplikasi. Contoh: Windows, Linux, macOS. Konsep: proses, thread, scheduling, memori (paging, segmentation), file system, keamanan, deadlock."
+  }
+}
